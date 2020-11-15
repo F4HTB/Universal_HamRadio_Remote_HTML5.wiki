@@ -27,15 +27,32 @@ BP for band pass.
 BP click allows you to click in the spectrogram (red) where you want to apply the band pass filter.
 Custom allows you to forge a filter based on the specifications of the webaudio API.
 
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
+11.Websocket state: allows you to view the different pipes where data is transmitted.
+wsTX is the socket for sending audio to the station.
+wsRX the one for the reception.
+wsCtrl is that of the CAT control.
+
+12.The callsign that you put when accessing.
+
+13.Access to the configuration page
+
+14.Access to the panadapter page: The icon appears only when an RTLSDR device is connected and the interface is connected.
+
+15.S-meter: allows you to view the S point in reception (yellow line). Allows you to view the squelch level (gray line).
+
+16.Adjusting the squelch level.
+
+17.Preselection of amateur radio bands.
+
+18.Management of personal frequencies.
+Save to Save the frequency and mode.
+Delete to delete.
+Recall to call back.
+
+19.PTT button.
+
+20.PTT button but remains locked
+
+21.Encode TX, you can check this if you chant to encode the tx flux. Optional and for testing.
+
+22.A measure of the latency between your control currency and the server.
