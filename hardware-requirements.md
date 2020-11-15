@@ -15,7 +15,7 @@ Example with an FT817:
 
 ![sound_diagram](https://user-images.githubusercontent.com/18350938/99190546-ff62b480-275e-11eb-9247-e2bc1a456c86.png)
 
-## **RTL Key to see FI as panadapter:**
+## **RTL Key to see FI as panadapter:**(optional)
 
 ![index](https://user-images.githubusercontent.com/18350938/99190460-895e4d80-275e-11eb-9c42-4fd711c2d85b.jpg)
 
