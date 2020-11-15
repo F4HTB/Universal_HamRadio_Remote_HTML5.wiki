@@ -36,3 +36,15 @@ KB9RLW KevLou
 W3DJS HamPisswd
 ```
 
+## **PAM authantification:**
+
+It use your pam authentification system.
+For ad a user in local account without creat home directory etc... 
+
+```
+adduser --no-create-home --system thecallsign
+```
+then enter the password etc...
+
+For other, you can surch on internet as 'pam ldap on raspberry pi' or 'pam mysql installation' etc...
+
