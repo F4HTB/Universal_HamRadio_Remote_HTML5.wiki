@@ -10,7 +10,7 @@ Example with an FT817:
 ![ft817_connection](https://user-images.githubusercontent.com/18350938/99190389-3f756780-275e-11eb-936f-dd8fd1c1fba6.png)
 
 ## **Depending on the radio, you need an interface to adapt the audio levels:**
-![sound_diagram](https://user-images.githubusercontent.com/18350938/99190333-e1488480-275d-11eb-8f6b-4a5d54e5e0d4.png)
+![sound_diagram](https://user-images.githubusercontent.com/18350938/99190546-ff62b480-275e-11eb-9247-e2bc1a456c86.png)
 
 ## **RTL Key to see FI as panadapter:**
 ![index](https://user-images.githubusercontent.com/18350938/99190460-895e4d80-275e-11eb-9c42-4fd711c2d85b.jpg)
