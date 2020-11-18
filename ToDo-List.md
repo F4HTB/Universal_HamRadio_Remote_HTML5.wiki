@@ -1,0 +1,1 @@
+You are welcome to make proposals by git (in the issue for example)
