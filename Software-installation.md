@@ -55,6 +55,7 @@ sudo cp UHRH.key /boot/UHRH.key
 The packages in official repositories are sometimes obsolete and it is necessary to use the latest version:
 
 ```
+sudo apt-get install autoconf automake libtool swig
 cd /tmp
 git clone https://github.com/Hamlib/Hamlib
 cd Hamlib
