@@ -46,28 +46,29 @@ Si vous êtes sous windows, utiliser le logiciel putty:
 
 ![12](https://user-images.githubusercontent.com/18350938/100547997-c6980480-3261-11eb-9408-aa9ae23edcc6.png)
 
-If you have a "Putty Security Alert" window click "yes".
+If you have a "Putty Security Alert" window click "yes".<br>
 
-a black window opens.
-on the line "login as:" put "pi"
-on the line "pi@raspberrypi.local's password:" put "raspberry"
-(Warning, it is normal that nothing is displayed on the password line, in fact your password is hidden for discretion)
-
-you should then see this:
+A black window will open.<br>
+on the line "login as:" put "pi"<br>
+on the line "pi@raspberrypi.local's password:" put "raspberry"<br>
+(Warning, it is normal that nothing is displayed on the password line, in fact your password is hidden for discretion)<br>
+<br>
+you should then see this:<br>
 ![13](https://user-images.githubusercontent.com/18350938/100548073-458d3d00-3262-11eb-9407-88bd17e79e5a.png)
-
-# **2.Software installation**
-
-## **a.Software prérequises installation**
-
+<br>
+# **2.Software installation**<br>
+<br>
+## **a.Software prérequises installation**<br>
+<br>
 Put the following command lines:(you can copy paste but don't forget to press the enter key at the end to validate the command)
 
 ```
 sudo apt-get update && sudo apt-get upgrade -y && sudo reboot
 ```
-This first command line will update and restart your installation.
-As soon as this is finished, you need to reconnect.
-After logging in, then continue with:
+<br>
+This first command line will update and restart your installation.<br>
+As soon as this is finished, you need to reconnect.<br>
+After logging in, then continue with:<br>
 ```
 sudo apt-get install -y git python3 python3-pip python3-numpy python3-tornado python3-serial python3-pyaudio rtl-sdr autoconf automake libtool swig
 sudo pip3 install pyalsaaudio pam pyrtlsdr
@@ -78,16 +79,16 @@ cd Hamlib/
 ./configure --with-python-binding PYTHON=$(which python3) 
 make && sudo make install && cd bindings && make && sudo make install
 ```
-
-## **b.Clone the repo**
-
+<br>
+## **b.Clone the repo**<br>
+<br>
 ```
 cd ~/
 git clone https://github.com/F4HTB/Universal_HamRadio_Remote_HTML5.git
 ```
-
-## **b.Run the code**
-
+<br>
+## **b.Run the code**<br>
+<br>
 ```
 cd ~/Universal_HamRadio_Remote_HTML5
 PYTHONPATH=/usr/local/lib/python3.7/site-packages:$PYTHONPATH ./UHRR
