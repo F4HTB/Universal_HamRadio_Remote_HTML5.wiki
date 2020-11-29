@@ -89,7 +89,7 @@ cd ~/
 git clone https://github.com/F4HTB/Universal_HamRadio_Remote_HTML5.git
 ```
 
-## **b.Run the code**
+## **c.Run the code**
 
 ```
 cd ~/Universal_HamRadio_Remote_HTML5
