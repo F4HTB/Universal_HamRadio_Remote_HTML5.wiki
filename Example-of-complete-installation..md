@@ -1,14 +1,15 @@
-# 1.Preparing the SD card
+# **1.Preparing the SD card**
 
 a.Put your SD card in your reader and plug this into a usb port
 ![0](https://user-images.githubusercontent.com/18350938/100547540-250fb380-325f-11eb-9f51-1598b67b998f.png)
 
-b.Download and install raspberry pi card management software
+## **b.Download and install raspberry pi card management software**
 
 Go to https://www.raspberrypi.org/software/
 Download and install Raspberry Pi Imager.
 
-c.Follow the illustrations to install the base lite image:
+c.## **Install the base lite image**
+Follow the illustrations to install the base lite image:
 
 ![1](https://user-images.githubusercontent.com/18350938/100547502-e5e16280-325e-11eb-86db-ff8dd6f3fc50.png)
 ![2](https://user-images.githubusercontent.com/18350938/100547511-ef6aca80-325e-11eb-99db-415f0177dd8a.png)
@@ -22,7 +23,7 @@ c.Follow the illustrations to install the base lite image:
 ![9b](https://user-images.githubusercontent.com/18350938/100548239-365abf00-3263-11eb-974e-eb8f6f5d0dd4.png)
 ![10](https://user-images.githubusercontent.com/18350938/100547610-a1a29200-325f-11eb-9a58-76dcdba7ef6b.png)
 
-d.ssh activation
+## **d.ssh activation**
 
 Disconnect and reconnect your usb sd card reader
 Go to windows explorer Click on the drive named "boot" In the list of files on the right, right click somewhere in the white. 
@@ -31,13 +32,15 @@ Rename it to "ssh" and be sure to remove the ".txt" extensions.
 
 ![11](https://user-images.githubusercontent.com/18350938/100547755-5a68d100-3260-11eb-92d7-beb77aa678f0.png)
 
-e.Connect the hardware and SD card.
+## **e.Connect the hardware and SD card.**
+
 Insert the sd card into your raspberry pi.
 Connect your CAT interface, your sound card.
 (Optional) Eventually connect your rtl sdr dongle to have the IF.
 Connect your network interface.(The wifi is not recommended because it introduces problems related to itself. If you are good, you can use it anyway)
 
-f.Connect in ssh
+## **f.Connect in ssh**
+
 Wait a minute or two for the raspberry pi to boot up and perform these power-on routines.
 Si vous êtes sous windows, utiliser le logiciel putty:
 
@@ -53,7 +56,10 @@ on the line "pi@raspberrypi.local's password:" put "raspberry"
 you should then see this:
 ![13](https://user-images.githubusercontent.com/18350938/100548073-458d3d00-3262-11eb-9407-88bd17e79e5a.png)
 
-G.Software prérequises installation
+# **2.Software installation**
+
+## **a.Software prérequises installation**
+
 Put the following command lines:(you can copy paste but don't forget to press the enter key at the end to validate the command)
 
 ```
@@ -64,4 +70,11 @@ As soon as this is finished, you need to reconnect.
 After logging in, then continue with:
 ```
 sudo apt-get install -y git python3 python3-pip python3-libhamlib2 python3-numpy python3-tornado python3-serial python3-pyaudio rtl-sdr
+sudo pip3 install pyalsaaudio pam
+```
+
+## **b.Clone the repo**
+
+```
+
 ```
