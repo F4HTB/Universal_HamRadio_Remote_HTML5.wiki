@@ -69,12 +69,26 @@ This first command line will update and restart your installation.
 As soon as this is finished, you need to reconnect.
 After logging in, then continue with:
 ```
-sudo apt-get install -y git python3 python3-pip python3-libhamlib2 python3-numpy python3-tornado python3-serial python3-pyaudio rtl-sdr
-sudo pip3 install pyalsaaudio pam
+sudo apt-get install -y git python3 python3-pip python3-numpy python3-tornado python3-serial python3-pyaudio rtl-sdr autoconf automake libtool swig
+sudo pip3 install pyalsaaudio pam pyrtlsdr
+cd ~/
+git clone https://github.com/Hamlib/Hamlib
+cd Hamlib/
+./bootstrap
+./configure --with-python-binding PYTHON=$(which python3) 
+make && sudo make install && cd bindings && make && sudo make install
 ```
 
 ## **b.Clone the repo**
 
 ```
+cd ~/
+git clone https://github.com/F4HTB/Universal_HamRadio_Remote_HTML5.git
+```
 
+## **b.Run the code**
+
+```
+cd ~/Universal_HamRadio_Remote_HTML5
+PYTHONPATH=/usr/local/lib/python3.7/site-packages:$PYTHONPATH ./UHRR
 ```
