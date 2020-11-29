@@ -78,7 +78,9 @@ cd Hamlib/
 ./bootstrap
 ./configure --with-python-binding PYTHON=$(which python3) 
 make && sudo make install && cd bindings && make && sudo make install
+sudo reboot
 ```
+You have to reconnect for the next stage.
 
 ## **b.Clone the repo**
 
