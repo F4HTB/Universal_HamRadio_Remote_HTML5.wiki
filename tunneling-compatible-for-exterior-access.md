@@ -1,4 +1,4 @@
-1.NGROCK  
+# 1.NGROCK  
 
 Go to https://dashboard.ngrok.com/  
 Create a free account.  
@@ -34,3 +34,17 @@ Here is https://e10e2f3c5917.ngrok.io
 
 This is not perfect and dépend on your network condition and the proxy server location...but it work...  
 
+# 2.NGROCK like with SSH tunneling and external vps.
+
+IF you have one vps or computer who is accesible via ssh and have public IP adress.
+
+a.Go to the public server and edit /etc/ssh/sshd_config and modify or add if necessary:
+```
+AllowTcpForwarding yes
+GatewayPorts yes
+```
+
+b.on the "client" where is your local uhrr or another http serveur you luch:
+```
+ssh -R 8888:localhost:8888 your_account@your_vps_ip.fr
+```
