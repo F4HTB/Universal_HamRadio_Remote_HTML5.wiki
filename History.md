@@ -1,3 +1,6 @@
+05/12/2020:
+-add tcp nodelay on websockets
+
 02/12/2020:  
 -add serials options 
  
