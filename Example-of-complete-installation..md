@@ -85,23 +85,25 @@ Put the following command lines:(you can copy paste but don't forget to press th
 sudo apt-get update && sudo apt-get upgrade -y && sudo reboot
 ```
 
-This first command line will update and restart your installation.
+This first command line will update your installation and restart.
 As soon as this is finished, you need to reconnect.
 After logging in, then continue with:
 ```
-sudo apt-get install -y git python3 python3-pip python3-numpy python3-tornado python3-serial python3-pyaudio rtl-sdr autoconf automake libtool swig
+sudo apt-get install -y git python3 python3-pip python3-numpy python3-tornado python3-serial python3-pyaudio rtl-sdr
 sudo pip3 install pyalsaaudio pam pyrtlsdr
+sudo apt-get autoremove -y --purge python3-libhamlib2
+sudo apt-get install -y autoconf automake libtool swig
 cd ~/
-git clone https://github.com/Hamlib/Hamlib
+git clone https://github.com/Hamlib/Hamlib.git
 cd Hamlib/
 ./bootstrap
-./configure --with-python-binding PYTHON=$(which python3) 
-make && sudo make install && cd bindings && make && sudo make install
+./configure --with-python-binding PYTHON=$(which python3)
+make all && sudo make install && cd bindings && make && sudo make install && sudo ldconfig
 sudo reboot
 ```
 You have to reconnect for the next stage.
 
-## **b.Clone the repo**
+## **b.Clone the UHRR repo**
 
 ```
 cd ~/
