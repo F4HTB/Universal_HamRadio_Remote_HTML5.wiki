@@ -68,8 +68,8 @@ Si vous êtes sous windows, utiliser le logiciel putty:
 If you have a "Putty Security Alert" window click "yes".
 
 A black window will open.
-On the line "login as:" put "pi"
-On the line "pi@raspberrypi.local's password:" put "raspberry"
+On the line "login as:" put "**pi**"
+On the line "pi@raspberrypi.local's password:" put "**raspberry**"
 (Warning, it is normal that nothing is displayed on the password line, in fact your password is hidden for discretion)
 
 You should then see this:
