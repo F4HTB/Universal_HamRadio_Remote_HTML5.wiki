@@ -23,7 +23,7 @@ Follow the illustrations to install the base lite image:
 ![9b](https://user-images.githubusercontent.com/18350938/100548239-365abf00-3263-11eb-974e-eb8f6f5d0dd4.png)
 ![10](https://user-images.githubusercontent.com/18350938/100547610-a1a29200-325f-11eb-9a58-76dcdba7ef6b.png)
 
-## **d.ssh activation**
+## **d.1.ssh activation**
 
 Disconnect and reconnect your usb sd card reader
 Go to windows explorer Click on the drive named "boot" In the list of files on the right, right click somewhere in the white. 
@@ -31,6 +31,25 @@ Click on "new" then "text document".
 Rename it to "ssh" and be sure to remove the ".txt" extensions.
 
 ![11](https://user-images.githubusercontent.com/18350938/100547755-5a68d100-3260-11eb-92d7-beb77aa678f0.png)
+
+## **d.2.Optional wifi configuration**
+
+Disconnect and reconnect your usb sd card reader
+Go to windows explorer Click on the drive named "boot" In the list of files on the right, right click somewhere in the white. 
+Click on "new" then "text document".
+Rename it to "wpa_supplicant.conf" and be sure to remove the ".txt" extensions.
+
+edit the file and add your wpa configuration like:
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=FR
+network={
+    ssid="your_wifi_ssid"
+    psk="your_wpa_key"
+}
+```
 
 ## **e.Connect the hardware and SD card.**
 
