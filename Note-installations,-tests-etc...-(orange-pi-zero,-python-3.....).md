@@ -30,7 +30,7 @@ Python is on 3.8 version and opus lib included in the project have some errors.
 I think i will remove the opus lib because this lib is not actualy maintained...
 
 **
-Note by EA1FID:
+Update note by EA1FID:
 1.In order to fix the error python3: undefined symbol: opus_strerror, I installed the opus-tool package by doing sudo apt-get install opus-tools
 2.In order to fix the ModuleNotFoundError: No module named 'Hamlib' error, I changed:
 ```
